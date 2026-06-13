@@ -5,15 +5,15 @@ export default function Hero() {
     <section className="hero">
       <div className="hero__content">
         <p className="hero__kicker">
-          BRAHMAN • ЙОГ С КАВКАЗА
+          ЙОГ С КАВКАЗА
         </p>
 
         <h1 className="hero__title">
-          viktor.yoga
+          BRAHMAN
         </h1>
 
         <p className="hero__subtitle">
-          спортсмен • музыкант • программист
+         блогер • спортсмен • музыкант
         </p>
       </div>
 

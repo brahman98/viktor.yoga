@@ -25,9 +25,10 @@ body {
 }
 
 .hero__kicker {
-  font-size: 12px;
+  font-size: 24px;
   letter-spacing: 3px;
   opacity: 0.6;
+  margin-bottom: -10px;
 }
 
 .hero__title {
@@ -35,12 +36,14 @@ body {
   line-height: 0.95;
   font-weight: 700;
   margin: 20px 0;
+  margin-left: -4px;
   letter-spacing: -4px;
 }
 
 .hero__subtitle {
   font-size: 18px;
   opacity: 0.7;
+  margin-top: -5px;
 }
 
 .hero__image img {
@@ -48,6 +51,77 @@ body {
   height: 80vh;
   object-fit: cover;
   border-radius: 24px;
+}
+
+.socials {
+  padding: 60px 0;
+}
+
+.socials__top {
+  margin-bottom: 40px;
+}
+
+.socials__label {
+  font-size: 20px;
+  letter-spacing: 3px;
+  opacity: 0.5;
+}
+
+.socials__title {
+  font-size: 48px;
+  margin: 16px 0;
+  max-width: 600px;
+}
+
+.socials__text {
+  opacity: 0.7;
+  font-size: 18px;
+}
+
+.socials__links {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: left;
+}
+
+.socials__link {
+  width: 72px;
+  height: 72px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+
+  text-decoration: none;
+
+  font-size: 28px;
+
+  transition: 0.2s;
+}
+
+.socials__link:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.socials__link--instagram {
+  color: #f58529;
+}
+
+.socials__link--tiktok {
+  color: #25f4ee;
+}
+
+.socials__link--youtube {
+  color: #ff0000;
+}
+
+.socials__link--vk {
+  color: #4c75a3;
 }
 
 @media (max-width: 768px) {
@@ -69,4 +143,23 @@ body {
     height: auto;
     max-height: 500px;
   }
+
+  .socials {
+    padding: 0;
+    padding-bottom: 60px;
+  }
+
+  .socials__title {
+    font-size: 32px;
+  }
+
+  .socials__link {
+    width: 64px;
+    height: 64px;
+    font-size: 24px;
+  }
+
+  .socials__links {
+  justify-content: space-around;
+}
 }
