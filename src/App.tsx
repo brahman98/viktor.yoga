@@ -14,7 +14,7 @@ export default function App() {
   const [menu, setMenu] = useState(false)
   return <>
     <header className="header"><div className="wrap header-inner">
-      <a className="brand" href="#top"><span className="monogram">VG</span><span>Victor Yoga</span></a>
+      <a className="brand" href="#top"><span className="monogram">VG</span><span>Viktor Yoga</span></a>
       <button className="menu" aria-expanded={menu} onClick={() => setMenu(!menu)}>Меню {menu ? '−' : '+'}</button>
       <nav className={menu ? 'nav active' : 'nav'} aria-label="Навигация">{nav.map(([href, label]) => <a key={href} href={href} onClick={() => setMenu(false)}>{label}</a>)}</nav>
       <span className="header-note">ЛИЧНЫЙ САЙТ <i/></span>
@@ -49,6 +49,6 @@ export default function App() {
         </article>)}</div>
       </section>
     </main>
-    <footer className="footer"><div className="wrap"><a className="brand" href="#top"><span className="monogram">VG</span><span>Victor Yoga</span></a><a href="#top">Наверх ↑</a></div></footer>
+    <footer className="footer"><div className="wrap"><a className="brand" href="#top"><span className="monogram">VG</span><span>Viktor Yoga</span></a><a href="#top">Наверх ↑</a></div></footer>
   </>
 }
